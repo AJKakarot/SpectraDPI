@@ -30,7 +30,6 @@ class PCAPWriter:
     def close(self):
         self.file.close()
 
-
 def create_ethernet_header(src_mac, dst_mac, ethertype=0x0800):
     return bytes.fromhex(dst_mac.replace(':', '')) + \
            bytes.fromhex(src_mac.replace(':', '')) + \

@@ -1,0 +1,21 @@
+# OS & IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.hallmark/
+.kilo/
+
+# Java / Maven
+java/target/
+*.jar
+*.class
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+
+# Temp test outputs
+filtered.pcap
+output.pcap
+*.log

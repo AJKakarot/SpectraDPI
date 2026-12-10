@@ -1,0 +1,8 @@
+.git
+.DS_Store
+.hallmark
+.kilo
+frontend/node_modules
+java/target
+filtered.pcap
+output.pcap
